@@ -128,6 +128,107 @@ once its done
      $ make -j16 install
 Should be good!
 
-Executables are available under whatever you set _INSTALL_PATH_ to
+Executables are available under whatever you set _INSTALL_PATH_ to.
 
 ## Linux Based Machines
+T-ReX and SCALE 6.2 have dependencies on several libraries that are required before you can install. They are as follows:
+
+- LAPACK/BLAS: should be available with INTEL compilers if you are using those.  If not, may need to install them from  [here](http://www.netlib.org/lapack/})
+- qt4.8.3: Should be able to download from [here](https://download.qt.io/archive/qt/4.8/4.8.3/).  Note, for whatever reason qt is installed under a directory called /Trolltech by default.
+- MPI Openmpi 1.10.2: is the most tested and seems to work.  Note, if you are using INTEL you need openmpi built with INTEL, conversely, if you are using GNU, you need openmpi built with GNU.  We will be using INTEL as it is the most tested.
+- INTEL:  intel compilers, we have been using the 2017 edition without issue.
+- CMAKE:  Any version greater than 2.8.2.
+
+The main difference between building on the HiperGator vs. a personal machine is the need to specify the location of many compilers.
+On skynet these are already installed.  For the location on those see the CMAKE script and the following bashrc profile.   Note, to edit your bash rc file you have to type something like:
+
+    vi ~/.bashrc
+
+If working on skynet you should configure your .bashrc file to look similar to the following one.
+
+    #---Zander bashrc for Skynet
+    umask 0007
+    #----GNU----#
+    export PATH=:/opt/rh/devtoolset-4/root/usr/bin:$PATH
+    #export PATH=:/opt/rh/devtoolset-3/root/usr/bin:$PATH
+    #export PATH=:/opt/rh/devtoolset-2/root/usr/bin:$PATH
+    #export PATH=:/opt/bin:$PATH
+    #-----INTEL----#
+    #source /opt/intel/composer_xe_2013_sp1/bin/compilervars.sh intel64
+    source /opt/intel/compilers_and_libraries_2017.1.132/linux/bin/compilervars.sh intel64
+    #----OPENMPI----#
+    export PATH=/usr/local/bin:$PATH
+    #----This line necessary for running T-ReX------#
+    export LD_LIBRARY_PATH=/usr/local/lib:$LD_LIBRARY_PATH
+    #-----QT-------#
+    export PATH=$PATH:/usr/lib64/qt4/bin
+    export PATH=$PATH:/usr/local/Trolltech/Qt-4.8.3/bin
+    export PATH=$PATH:.
+
+Below is a sample CMAKE build script configured for SKYNET
+    #!/bin/bash
+    SRCPATH=/home/project/itar/zanderm/TDKENO2.0/scale6.2.1
+    export INSTALL_PATH=/home/project/itar/zanderm/sc621
+    OPTIONS="${SRCPATH}/script/options_scale_packages.cmake"
+    DATA=/home/project/itar/scale6.2_data/data
+    #
+    # Remove CMakeCache and Files
+    #
+    if [ -e CMakeCache.txt ] ; then
+        rm -rf CMake*
+    fi
+
+    # Allow user to set PACKAGE_LIST_PATH in their environment
+    #
+    export PACKAGE_LIST_PATH=${PACKAGE_LIST_PATH:-${OPTIONS}}
+    # issue the following in command line prior to executing this script
+
+    MPI=/usr/local/bin/
+    export PATH=${MPI}:${PATH}
+    LAPACK=/opt/intel/compilers_and_libraries_2017.1.132/linux/mkl/lib/intel64
+    QT=/usr/local/Trolltech/Qt-4.8.3
+    export PATH=${QT}/bin:${PATH}
+
+    cmake \
+       -D SCALE_CONFIGURE_OPTIONS_FILE:FILEPATH=${PACKAGE_LIST_PATH} \
+       -D SCALE_DATA_DIR:STRING="${DATA}" \
+       -D MPI_BASE_DIR:FILEPATH="${MPI}" \
+       -D DART_TESTING_TIMEOUT:STRING=3500 \
+       -D SCALE_ENABLE_TESTS:BOOL=ON \
+       -D SCALE_ENABLE_Ampx:BOOL=ON \
+       -D SCALE_ENABLE_AmpxTools:BOOL=ON \
+       -D SCALE_ENABLE_REGRESSION_TESTS:BOOL=ON \
+       -D SCALE_ENABLE_SAMPLE_TESTS:BOOL=ON \
+       -D CMAKE_BUILD_TYPE:STRING=DEBUG \
+       -D CMAKE_INSTALL_PREFIX:STRING=${INSTALL_PATH} \
+       -D TPL_ENABLE_MPI:BOOL=ON \
+       -D SCALE_ENABLE_SequenceOrigami:BOOL=OFF \
+       -D CMAKE_C_LINK_FLAGS:STRING="${CMAKE_C_LINK_FLAGS} 
+       -L/opt/rh/devtoolset-4/root/usr/lib/gcc/x86_64-redhat-linux/5.3.1 -lstdc++" \
+       -D CMAKE_CXX_LINK_FLAGS:STRING="${CMAKE_CXX_LINK_FLAGS} 
+       -L/opt/rh/devtoolset-4/root/usr/lib/gcc/x86_64-redhat-linux/5.3.1 -lstdc++" \
+       -D CMAKE_Fortran_LINK_FLAGS:STRING="${CMAKE_Fortran_LINK_FLAGS} 
+       -L/opt/rh/devtoolset-4/root/usr/lib/gcc/x86_64-redhat-linux/5.3.1 -lstdc++" \
+       -D TPL_LAPACK_LIBRARIES:FILEPATH="${LAPACK}/libmkl_lapack95_ilp64.a" \
+       -D TPL_BLAS_LIBRARIES:FILEPATH="-L${LAPACK} 
+       -lmkl_intel_lp64  -lmkl_lapack95_lp64 -lmkl_core -lmkl_sequential" \
+       -D CMAKE_Fortran_FLAGS_DEBUG_OVERRIDE:STRING="-g -O0 -traceback" \
+       -D CMAKE_CXX_FLAGS_DEBUG_OVERRIDE:STRING="-g -O0" \
+    ${SRCPATH}
+
+Once you have script the above CMAKE script configured properly and the dependencies downloaded you can begin building and installing.
+
+    $ cd TDKENO2.0
+    $ cd scale6.2
+    $ cd build
+    $ mkdir Build_directory_name (e.g. Intel_2017_openmpi1.10.2-HPG2, something that makes sense to you)
+    $ cd Build_directory_name
+    $ cp ../script/Linux_intel2017_openmpi1.10.2.cmake .
+
+    $ ./Linux_intel2017_openmpi1.10.2.cmake ../..
+    .... lots of output ....
+    once its done
+    $ make -j16 install
+Should be good!
+
+Executables are available under whatever you set _INSTALL_PATH_ to

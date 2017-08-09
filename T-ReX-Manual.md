@@ -1,0 +1,1 @@
+Basically, move the T-ReX manual from sharelatex to here. 

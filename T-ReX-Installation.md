@@ -1,4 +1,4 @@
-# Getting Started
+# Getting Started With T-ReX
 The TRansient Reactor Excursion Simulator (T-ReX) is a code that solves the time-dependent transport equation with the explicit representation of delayed neutrons using the Improved Quasi Static (IQS) method.  It does so in a hybrid manner, where the flux shape is found stochastically with the KENO Monte Carlo code and the point kinetics equations are solved deterministically. The following guide describes how to build T-ReX on linux based systems, provides descriptions of setting up the necessary files for running transient simulations, a brief overview of IQS theory is given, and how the theory is applied in T-ReX.
 
 # Distribution of T-ReX

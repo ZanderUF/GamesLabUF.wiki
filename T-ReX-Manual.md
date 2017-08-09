@@ -77,6 +77,7 @@ Make sure you uploaded the correct id_pub.rsa.  Make sure you have git installed
     $ git clone goluoglu@git.rc.ufl.edu:TDKENO2.0.git
 
 An additional repository is used to keep track of various tools for T-ReX simulations.  This includes the TREAT input generator, a volumes extractor and some other tools.
+
     $ git clone goluoglu@git.rc.ufl.edu:T-ReX_tools.git
 
 # Building T-ReX 
@@ -89,14 +90,44 @@ Since the HiperGator has many compilers available to the user without requiring 
 
 This script makes use of INTEL compilers from 2017 and OPENMPI/1.10.2
        Edit _Linux_intel2017_openmpi1.10.2.cmake_ file
+
 Change 
-    SRCPATH=/ufrc/goluoglu/itar/zanderm/TDKENO2.0/scale6.2 
+
+    SRCPATH=/ufrc/goluoglu/itar/zanderm/TDKENO2.0/scale6.2
 
 to point to your scale6.2 source code
 
 Change 
-    export INSTALL\_PATH=/ufrc/goluoglu/itar/zanderm/sc2 
-to a path you have access too, DONT override mine!!
+
+    export INSTALL_PATH=/ufrc/goluoglu/itar/zanderm/sc2 
+
+to a path you have access too, PLEASE do no override mine!!
 
 If you want, change the data directory, though it doesn't matter much. 
-    DATA=/ufrc/goluoglu/itar/zanderm/data 
+
+     DATA=/ufrc/goluoglu/itar/zanderm/data
+
+I would start a development session with multiple cores for faster building
+
+     $ module load ufrc
+     $ srundev --time=120:00 --cpus-per-task=16
+
+Execute the following commands to load the proper variables
+
+     $ module purge
+     $ module load cmake/3.6.3 intel/2017.1.132 qt/4.8.3 java/1.8.0_31 doxygen/1.8.3.1
+     $ module load openmpi/1.10.2
+
+Run the script pointing to the source code (two directories back typically, that is the '../..' part
+
+     $ ./Linux_intel2017_openmpi1.10.2.cmake ../..
+
+.... lots of output ....
+once its done
+
+     $ make -j16 install
+Should be good!
+
+Executables are available under whatever you set _INSTALL_PATH_ to
+
+## Linux Based Machines

@@ -1,0 +1,1 @@
+Resources and checklist for students new to the group. 

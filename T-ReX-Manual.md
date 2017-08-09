@@ -67,3 +67,36 @@ In that case try the following:
 SUCCESS!?
 There should be a directory with the files called _TDKENO2.0_
 
+## Cloning on a personal computer
+Make sure you uploaded the correct id_pub.rsa.  Make sure you have git installed on your computer.  Install instructions for git can easily be found, for example [here](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git). If you are not sure if you have git try typing the following in a terminal:
+
+    $ git --version
+    should say version "1.9.0” or something – this is just to verify git is loaded
+    $ git clone goluoglu@git.rc.ufl.edu:TDKENO2.0.git
+    ***DO keep the "goluoglu" before the @, DO NOT put your username***
+    $ git clone goluoglu@git.rc.ufl.edu:TDKENO2.0.git
+
+An additional repository is used to keep track of various tools for T-ReX simulations.  This includes the TREAT input generator, a volumes extractor and some other tools.
+    $ git clone goluoglu@git.rc.ufl.edu:T-ReX_tools.git
+
+# Building T-ReX 
+Building T-ReX so you can run simulations requires the creation of 3 executables, referred to as _trex_, _kenova_, and _kenovi_.  Since we utilize a modified form of the Monte Carlo code KENO (either KENO V.a or KENO-VI) we explicitly build KENO V.a (_kenova_) and KENO-VI (_kenovi_) executable.  Since we have to build KENO we rely on the SCALE 6.2 build system.  Much of the code within SCALE 6.2 is highly dependent one on another and as such it is difficult to pull away only the KENO parts of the code.  The T-ReX source code is not a part of the SCALE 6.2 build system, and is contained under the /packages directory.  At this time T-ReX with SCALE 6.2 KENOs only works consistently on linux based operating systems.  We proceed by highlighting the differences between building on the HiperGator and a typical linux machine.
+
+## Building on the HiperGator
+Since the HiperGator has many compilers available to the user without requiring any installation, the build is somewhat simplified and relatively consistent.  The canonical build script for the HiperGator can be found under:
+     
+    /TDKENO2.0/scale6.2/script/Linux_intel2017_openmpi1.10.2.cmake
+
+This script makes use of INTEL compilers from 2017 and OPENMPI/1.10.2
+       Edit _Linux_intel2017_openmpi1.10.2.cmake_ file
+Change 
+    SRCPATH=/ufrc/goluoglu/itar/zanderm/TDKENO2.0/scale6.2 
+
+to point to your scale6.2 source code
+
+Change 
+    export INSTALL\_PATH=/ufrc/goluoglu/itar/zanderm/sc2 
+to a path you have access too, DONT override mine!!
+
+If you want, change the data directory, though it doesn't matter much. 
+    DATA=/ufrc/goluoglu/itar/zanderm/data 

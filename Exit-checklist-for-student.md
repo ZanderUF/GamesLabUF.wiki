@@ -1,0 +1,1 @@
+Checklist for students departing from the group. 

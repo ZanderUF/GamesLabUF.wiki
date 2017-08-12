@@ -3,14 +3,15 @@
 This page contains a checklist of accounts to get and a description of resources available.  Additionally, there are a series of online classes to become acquainted with the tools and related background material to be a productive member of the group. 
 
 ## Administrative Checklist
+These are in order of priority.
 
 1. Get access to export controlled software by going [here](https://rsicc.ornl.gov/CustomerService.aspx)
     - If you have not used RSICC before you need to register.
-    - Once registered put in a request for software. Request the following
-              * SCALE 6.2.1 
-              * MCNP6
-              * Serpent 2
-    - After you receive confirmation the software will be mailed to the address you specified.  In the mean time you can get access to versions of this software installed on our machines, just forward the confirmation email to Dr. Goluoglu and Zander.
+    - Once registered put in a request for software. Request the following software packages:
+              * SCALE 6.2.1 *
+              * MCNP6 *
+              * Serpent 2 *
+    - After you receive confirmation the software will be mailed to the physical address you specified.  In the mean time you can get access to versions of this software installed on our machines, just forward the confirmation email to Dr. Goluoglu and Zander.  
 
 2. Get keys to the student offices in NSC 223 and 317.  To get keys go to [here](http://support.mse.ufl.edu/services/request-keys/) and fill out the form.  Under the Professor drop down put _Sedat Goluoglu_.
 
@@ -25,15 +26,41 @@ Just like in an experimental laboratory, to be a successful member of the group 
 
 Learning how to use the command line and related computational tools requires practice and perseverance. Additionally, understanding some of the theoretical constructs behind what various codes are doing is imperative if you are to interpret the data produced by simulation.  
 
-The next listed items should be completed if you are unfamiliar with the topic list.  A good rule of thumb, if you do not understand the title of these tasks you should complete it.  There are various training classes offered in person on campus by people at the HiperGator, a schedule of which can be found here [here](https://help.rc.ufl.edu/doc/Training).
+The next listed items should be completed if you are unfamiliar with the topic list.  A good rule of thumb, if you do not understand the title of these tasks you should complete it.  The expected knowledge obtained through these exercises are listed in bullet points after each numbered task.  You do not need to be a complete expert but at least have the ability to know where to find answers when you are stuck.  Additionally, there are various training classes offered in person on campus by people at the HiperGator, a schedule of which can be found here [here](https://help.rc.ufl.edu/doc/Training).
 
-1. Linux Command Line Basics. If you are unfamiliar with Linux and the command line please go through the following Udacity course to your satisfaction [Linux Course](https://www.udacity.com/course/linux-command-line-basics--ud595).  For an alternative, there is a training presented by some of the people at the HPG [UF Linux Training](https://training.it.ufl.edu/training/items/intro-to-linux-command-line.html).
+1. Linux Command Line Basics. If you are unfamiliar with Linux and the command line please go through the following Udacity course to your satisfaction [Linux Course](https://www.udacity.com/course/linux-command-line-basics--ud595).  For an alternative, there is a training presented by some of the people at the HPG [UF Linux Training](https://training.it.ufl.edu/training/items/intro-to-linux-command-line.html). Expectation after completing the course:
+    - You should be able to navigate through a file system using the command line interface.
+    - Know how to copy files from a local computer to a remote one. E.g. from a computer in the office to skynet.
+    - Perform basic edits of a text file with a command line editor.  Possible editors are VIM, emacs, nano.  
+    - Remotely log into a cluster using ssh.  
 
 2. Introduction to the HiperGator (required). Please complete the following training to become acquainted with the HiperGator [Intro to HiperGator](https://training.it.ufl.edu/training/items/introduction-to-research-computing-and-hipergator.html).
+    - Know how to transfer files to the HiperGator
+    - Have a basic understanding of how to submit a job with a SLURM script.
+    - Know how to load compilers with the module system.
+    - Know how to setup a development session.
+    - Know where the [HiperGator wiki](https://help.rc.ufl.edu/doc/Getting_Started) page is in case you forget things, 
 
-3. Understanding Version Control with Git. [Git Course](https://www.udacity.com/course/version-control-with-git--ud123).
+
+3. Understanding Version Control with Git. [Git Course](https://www.udacity.com/course/version-control-with-git--ud123).  A good cheat sheet is available [here](http://git.huit.harvard.edu/guide/)
+    - Make sure git is installed on the computer you plan on working on.
+    - Know how to 'clone' a repository. 
+    - Know how to add, commit, and push to a git repository. 
 
 4. If you have no programming experience, check out this Introduction to Python class. It is a reasonable way to get your hands dirty with minimal effort [Python Class](https://www.coursera.org/learn/python).
+    - Know how to print things to a screen and declare variables.
+    - Understand the tab requirements for Python
+    - Know what conditional statements are, e.g. 'if' 'else' and how to use them on a basic level.
+    - Know what a 'for' and 'while' loop are
+    - Understand the difference in data types, e.g. integer, float, array, string
+
+5. Fortran 90. [Quick Fortran 90 Intro](http://www.chem.ucl.ac.uk/resources/history/people/vanmourik/images/Fortran%2095-manual.pdf) This one is semi-optional but is necessary if you plan on editing any T-ReX source code.
+    - Know how to declare variables.
+    - Understand the difference in variable types, e.g. integer, float, array(multidimensional), character
+    - Know how to compile a program.
+    - Know how to write a function.
+    - Know how variables are passed between different modules. 
+    - Understand the difference in data types, e.g. integer, float, array, string
 
 
 ## Description of computational resources

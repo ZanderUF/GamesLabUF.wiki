@@ -20,10 +20,12 @@ Use your favorite Text editor
 - Canopy has a built in
 
 Some templates can be found at the following GitHub repo
-    https://github.com/ZanderUF/Plotting-with-Python.git
+[https://github.com/ZanderUF/Plotting-with-Python.git](https://github.com/ZanderUF/Plotting-with-Python.git)
 
 Can clone via command line
+
     git clone https://github.com/ZanderUF/Plotting-with-Python.git
+
 clones into your current directory
 
 In browser: go to URL Click button on right side that says clone into

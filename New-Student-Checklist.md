@@ -28,6 +28,7 @@ These are in order of priority.
 
 8. Create a Slack account.  Slack is used for instant messaging and is useful for quick messages that may be less suited to emails.  [https://games-lab.slack.com/](https://games-lab.slack.com/)  Email Zander for an account. 
 
+9. Group website.  If you would like to have a picture and blurb about you on our group  [http://goluogluresearch.com/group.html](http://goluogluresearch.com/group.html) wesbite, email Zander
 
 ## Background tools and material
 Just like in an experimental laboratory, to be a successful member of the group you must be able to use the tools available in our computational environment. Namely, being able to interact with Linux, having some comfort using the command line, programming at some level, and performing data analysis.  Furthermore, there are many resources available online and often questions can be answered that way so there is an impetus to figure things out on your own if possible.

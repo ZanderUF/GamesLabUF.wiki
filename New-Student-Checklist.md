@@ -20,6 +20,11 @@ These are in order of priority.
 4. Get an account on Skynet, the group's local cluster.  Please contact Zander to get this setup.  
 
 5. Get an account on an iMac you wish to work on in one of the two offices.  Please contact Zander to get this setup. Note, for the Windows machines you do not need a different account, you can just log on with your UF Gatorlink credentials. 
+
+6. Get access to the groups 'Sharepoint', this has a lot of articles and related documentation that may be more sensitive and therefore cannot be on this wiki. To access you go to this link [this link](https://uflorida.sharepoint.com/sites/eng/mse/goluoglu/).  If you cannot get access to this page please email
+ support@mse.ufl.edu and ask for permission access Dr. Goluoglu's sharepoint account, cc goluoglu@mse.ufl.edu to expedite this process.
+
+7. Get an account for our Teamwork site. [https://gameslab.teamwork.com/](https://gameslab.teamwork.com/) Ask Dr. Goluoglu to create you an account.  The Teamwork site is used to keep track of assignments and collaborate with others in the group.
  
 ## Background tools and material
 Just like in an experimental laboratory, to be a successful member of the group you must be able to use the tools available in our computational environment. Namely, being able to interact with Linux, having some comfort using the command line, programming at some level, and performing data analysis.  Furthermore, there are many resources available online and often questions can be answered that way so there is an impetus to figure things out on your own if possible.

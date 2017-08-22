@@ -80,3 +80,7 @@ The next listed items should be completed if you are unfamiliar with the topic l
 3. Office iMacs: There are several 27" iMacs in each of the two offices. These have 3Tb Fusion HDs and an i7 processor with 32Gb of ram.  Most are running the latest version of OSX.  
 
 4. Office Windows Dell Computers: There are several Windows machines available.  To login simply use your UF Gatorlink credentials. 
+
+5.  We have two Dell laptops with Windows installed on each.  These are primarily used for group meetings but if you need to use on travel or something else just inquire with Dr. Goluoglu.
+
+6.  If there is something else you need please ask!

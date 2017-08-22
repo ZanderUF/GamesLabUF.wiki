@@ -25,7 +25,10 @@ These are in order of priority.
  support@mse.ufl.edu and ask for permission access Dr. Goluoglu's sharepoint account, cc goluoglu@mse.ufl.edu to expedite this process.
 
 7. Get an account for our Teamwork site. [https://gameslab.teamwork.com/](https://gameslab.teamwork.com/) Ask Dr. Goluoglu to create you an account.  The Teamwork site is used to keep track of assignments and collaborate with others in the group.
- 
+
+8. Create a Slack account.  Slack is used for instant messaging and is useful for quick messages that may be less suited to emails.  [https://games-lab.slack.com/](https://games-lab.slack.com/)  Email Zander for an account. 
+
+
 ## Background tools and material
 Just like in an experimental laboratory, to be a successful member of the group you must be able to use the tools available in our computational environment. Namely, being able to interact with Linux, having some comfort using the command line, programming at some level, and performing data analysis.  Furthermore, there are many resources available online and often questions can be answered that way so there is an impetus to figure things out on your own if possible.
 

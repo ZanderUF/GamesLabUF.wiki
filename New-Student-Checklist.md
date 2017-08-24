@@ -13,7 +13,7 @@ These are in order of priority.
               * Serpent 2 *
     - After you receive confirmation the software will be mailed to the physical address you specified.  In the mean time you can get access to versions of this software installed on our machines, just forward the confirmation email to Dr. Goluoglu and Zander.  
 
-2. Get keys to the student offices in NSC 223 and 317.  To get keys go to [here](http://support.mse.ufl.edu/services/request-keys/) and fill out the form.  Under the Professor drop down put _Sedat Goluoglu_.
+2. Get keys to the student offices in NSC 232 and 317.  To get keys go to [here](http://support.mse.ufl.edu/services/request-keys/) and fill out the form.  Under the Professor drop down put _Sedat Goluoglu_.
 
 3. Get an account to access the HiperGator by going [here](https://www.rc.ufl.edu/access/account-request/).  For sponsor, select _Sedat Goluoglu_. 
 

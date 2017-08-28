@@ -11,7 +11,7 @@ These are in order of priority.
               * SCALE 6.2.1 *
               * MCNP6 *
               * Serpent 2 *
-    - After you receive confirmation the software will be mailed to the physical address you specified.  In the mean time you can get access to versions of this software installed on our machines, just forward the confirmation email to Dr. Goluoglu and Zander.  
+    - Note, you will receive confirmation via email that your 'request' has been turned in.  Later you will receive confirmation that you have been approved.  After approval, the software will be mailed to the physical address you specified.  In the mean time you can get access to versions of this software installed on our machines, just forward the approval confirmation email (not the 'request' email) to Dr. Goluoglu and Zander.  
 
 2. Get keys to the student offices in NSC 232 and 317.  To get keys go to [here](http://support.mse.ufl.edu/services/request-keys/) and fill out the form.  Under the Professor drop down put _Sedat Goluoglu_.
 

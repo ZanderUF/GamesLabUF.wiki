@@ -1,4 +1,4 @@
-Honestly, there are like 50K guides on Python so the following may be of minimal use.  Might be a good place for keywords to Google more in depth if this is confusing. 
+Honestly, there are like 50 million guides on Python so the following may be of minimal use.  Might be a good place for keywords to Google more in depth if this is confusing. 
 
 The simplest way to get started is to obtain Canopy
 

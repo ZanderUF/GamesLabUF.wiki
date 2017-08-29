@@ -8,9 +8,9 @@ These are in order of priority.
 1. Get access to export controlled software by going [here](https://rsicc.ornl.gov/CustomerService.aspx)
     * If you have not used RSICC before you need to register.
     * Once registered, put in a request for software. Request the following software packages:
-              - SCALE 6.2.1 
-              - MCNP6.1/MCNP5/MCNPX-EXE 
-              - SERPENT
+        - SCALE 6.2.1 
+        - MCNP6.1/MCNP5/MCNPX-EXE 
+        - SERPENT
     * Be sure to request the source code for SCALE, but you will only need the executable versions (EXE) for SERPENT and MCNP
     * When asked for specific end use information use something similar to:
         >I am (a/an graduate/undergraduate) student working on software development for the University of Florida's time-dependent neutron transport code T-ReX. T-ReX is dependent on SCALE, so I require the source code to be able to work on it. I will be simulating transient experiments from the Transient Reactor Test Facility (TREAT), using T-ReX to assess the sensitivity of these transient results to various input parameters. I will also run the same simulations using MCNP and SERPENT to compare the results. The results will be published as ANS transactions as well as journal articles where appropriate.

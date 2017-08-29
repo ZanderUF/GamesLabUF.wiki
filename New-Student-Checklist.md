@@ -7,10 +7,13 @@ These are in order of priority.
 
 1. Get access to export controlled software by going [here](https://rsicc.ornl.gov/CustomerService.aspx)
     - If you have not used RSICC before you need to register.
-    - Once registered put in a request for software. Request the following software packages:
-              * SCALE 6.2.1 *
-              * MCNP6 *
-              * Serpent 2 *
+    - Once registered, put in a request for software. Request the following software packages:
+              * SCALE 6.2.1 
+              * MCNP6.1/MCNP5/MCNPX-EXE 
+              * SERPENT
+    - Be sure to request the source code for SCALE, but you will only need the executable versions (EXE) for SERPENT and MCNP
+    - When asked for specific end use information use something similar to:
+        >I am (a/an graduate/undergraduate) student working on software development for the University of Florida's time-dependent neutron transport code T-ReX. T-ReX is dependent on SCALE, so I require the source code to be able to work on T-ReX. I will be simulating transient experiments from the Transient Reactor Test Facility (TREAT) using T-ReX to assess the sensitivity of transient results to various input parameters. I will also run the same simulations using MCNP and SERPENT to compare the results. The results will be published as ANS transactions as well as journal articles where appropriate.
     - Note, you will receive confirmation via email that your 'request' has been turned in.  Later you will receive confirmation that you have been approved.  After approval, the software will be mailed to the physical address you specified.  In the mean time you can get access to versions of this software installed on our machines, just forward the approval confirmation email (not the 'request' email) to Dr. Goluoglu and Zander.  
 
 2. Get keys to the student offices in NSC 232 and 317.  To get keys go to [here](http://support.mse.ufl.edu/services/request-keys/) and fill out the form.  Under the Professor drop down put _Sedat Goluoglu_.

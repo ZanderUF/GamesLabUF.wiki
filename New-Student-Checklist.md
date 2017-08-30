@@ -16,22 +16,24 @@ These are in order of priority.
         >I am (a/an graduate/undergraduate) student working on software development for the University of Florida's time-dependent neutron transport code T-ReX. T-ReX is dependent on SCALE, so I require the source code to be able to work on it. I will be simulating transient experiments from the Transient Reactor Test Facility (TREAT), using T-ReX to assess the sensitivity of these transient results to various input parameters. I will also run the same simulations using MCNP and SERPENT to compare the results. The results will be published as ANS transactions as well as journal articles where appropriate.
     - Note, you will receive confirmation via email that your 'request' has been turned in.  Later you will receive confirmation that you have been approved.  After approval, the software will be mailed to the physical address you specified.  In the mean time you can get access to versions of this software installed on our machines, just forward the approval confirmation email (not the 'request' email) to Dr. Goluoglu and Zander.  
 
-2. Get keys to the student offices in NSC 232 and 317.  To get keys go to [here](http://support.mse.ufl.edu/services/request-keys/) and fill out the form.  Under the Professor drop down put _Sedat Goluoglu_.
+2. Take Export Control training online.  After you complete the training you can proceed to the next steps.  For info on export control training please email Dr. Goluoglu.
 
-3. Get an account to access the HiperGator by going [here](https://www.rc.ufl.edu/access/account-request/).  For sponsor, select _Sedat Goluoglu_. 
+3. Get keys to the student offices in NSC 232 and 317.  To get keys go to [here](http://support.mse.ufl.edu/services/request-keys/) and fill out the form.  Under the Professor drop down put _Sedat Goluoglu_.
 
-4. Get an account on Skynet, the group's local cluster.  Please contact Zander to get this setup.  
+4. Get an account to access the HiperGator by going [here](https://www.rc.ufl.edu/access/account-request/).  For sponsor, select _Sedat Goluoglu_. 
 
-5. Get an account on an iMac you wish to work on in one of the two offices.  Please contact Zander to get this setup. Note, for the Windows machines you do not need a different account, you can just log on with your UF Gatorlink credentials. 
+5. Get an account on Skynet, the group's local cluster.  Please come by office 232 to get an account set up.  
 
-6. Get access to the group's 'Sharepoint'. This has a lot of articles and related documentation that may be more sensitive and therefore cannot be on this wiki. To access the Sharepoint go to this link [this link](https://uflorida.sharepoint.com/sites/eng/mse/goluoglu/).  If you cannot get access to this page please email
+6. Get an account on an iMac (just 1) you wish to work on in one of the two offices.  Please contact Zander to get this setup.  iMac accounts will have to get setup in person. Note, for the Windows machines you do not need a different account, you can just log on with your UF Gatorlink credentials. 
+
+7. Get access to the group's 'Sharepoint'. This has a lot of articles and related documentation that may be more sensitive and therefore cannot be on this wiki. To access the Sharepoint go to this link [this link](https://uflorida.sharepoint.com/sites/eng/mse/goluoglu/).  If you cannot get access to this page please email
  support@mse.ufl.edu and ask for permission access Dr. Goluoglu's sharepoint account, cc goluoglu@mse.ufl.edu to expedite this process.
 
-7. Get an account for our Teamwork site. [https://gameslab.teamwork.com/](https://gameslab.teamwork.com/) Ask Dr. Goluoglu to create you an account.  The Teamwork site is used to keep track of assignments and collaborate with others in the group.
+8. Get an account for our Teamwork site. [https://gameslab.teamwork.com/](https://gameslab.teamwork.com/) Ask Dr. Goluoglu to create you an account.  The Teamwork site is used to keep track of assignments and collaborate with others in the group.
 
-8. Create a Slack account.  Slack is used for instant messaging and is useful for quick messages that may be less suited to emails.  [https://games-lab.slack.com/](https://games-lab.slack.com/)  Email Zander for an account. 
+9. Create a Slack account.  Slack is used for instant messaging and is useful for quick messages that may be less suited to emails.  [https://games-lab.slack.com/](https://games-lab.slack.com/)  Email Zander for an account. 
 
-9. Group website.  If you would like to have a picture and blurb about you on our group  [http://goluogluresearch.com/group.html](http://goluogluresearch.com/group.html) wesbite, email Zander
+10. Group website.  If you would like to have a picture and blurb about you on our group  [http://goluogluresearch.com/group.html](http://goluogluresearch.com/group.html) wesbite, email Zander
 
 ## Background tools and material
 Just like in an experimental laboratory, to be a successful member of the group you must be able to use the tools available in our computational environment. Namely, being able to interact with Linux, having some comfort using the command line, programming at some level, and performing data analysis.

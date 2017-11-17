@@ -8,7 +8,7 @@ These are in order of priority.
 1. Get access to export controlled software by going [here](https://rsicc.ornl.gov/CustomerService.aspx)
     - If you have not used RSICC before you need to register.
     - Once registered, put in a request for software. Request the following software packages:
-        * SCALE 6.2.2
+        * SCALE 6.2.1 (or higher version if available)
         * MCNP6.1/MCNP5/MCNPX-EXE (or higher version if available)
         * SERPENT (then talk to Jaakko about getting Serpent 2.1.**, where ** = latest version)
     - Be sure to request the source code for SCALE, but you will only need the executable versions (EXE) for SERPENT and MCNP

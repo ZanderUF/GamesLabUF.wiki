@@ -50,10 +50,11 @@ Copy the ssh key. You can view the ssh key by typing:
 on the terminal while logged into the machine you want to clone to.
 
 Now, go back to Safari or whatever browser to add the ssh key to your profile.
--> Click on your profile icon in the top right corner of the main GitLab page and you should see a drop down menu
--> Then click on 'settings, this should bring you to a new page.
--> On the left hand side of the page click the button 'SSH Keys'
--> Add the ssh key by copying the ssh key text into the appropriate box
+
+    -> Click on your profile icon in the top right corner of the main GitLab page and you should see a drop down menu
+    -> Then click on 'settings, this should bring you to a new page.
+    -> On the left hand side of the page click the button 'SSH Keys'
+    -> Add the ssh key by copying the ssh key text into the appropriate box
 
 Now you should be able to clone git repositories you have access to. 
 

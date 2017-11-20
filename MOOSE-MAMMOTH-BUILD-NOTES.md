@@ -30,10 +30,15 @@ Create a tunnel into the HPC environment and leave it running while you require 
 Modify socks proxy,  I used safari and provided snapshots of the menus you have to go to.
 Basically
 	-> Open Safari
-
 	-> Click preferences
+
+![](https://imgur.com/a/TwQdE)
+
 	-> Advanced panel
 	-> Click proxies
+
+![](https://imgur.com/a/GCbBf)
+
 	-> modify Socks Proxy to localhost : 5555
 
 Open up Safari (or whatever browser) and go to [www.hpcgitlab.inl.gov](www.hpcgitlab.inl.gov)

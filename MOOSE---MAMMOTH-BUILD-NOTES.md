@@ -4,7 +4,7 @@ You need to have a GitLab account, this is just another extension of Git like Gi
 
 *Note, once you have a GitLab account you need to be added to the mammoth group*
 
-You can email Mark DeHart or Yaqi Wang from INL to be added to the Mammoth group.
+You can email Mark DeHart or Yaqi Wang from INL to be added to the Mammoth group AND the RattleSnake Group
 
 Open up a terminal on your local computer.
 

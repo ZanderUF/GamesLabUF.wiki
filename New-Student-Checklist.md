@@ -22,9 +22,9 @@ These are in order of priority.
 
 4. Get an account to access the HiperGator by going [here](https://www.rc.ufl.edu/access/account-request/).  For sponsor, select _Sedat Goluoglu_. 
 
-5. Get an account on Skynet, the group's local cluster.  Please come by office 232 to get an account set up.  
+5. (OPTIONAL)  If you are planning on doing T-ReX development work you should an account on Skynet, the group's local cluster.  More information about Skynet is at the bottom of this page  Please come by office 232 to get an account set up.  
 
-6. Get an account on an iMac (just 1) you wish to work on in one of the two offices.  Please contact Zander to get this setup.  iMac accounts will have to get setup in person. Note, for the Windows machines you do not need a different account, you can just log on with your UF Gatorlink credentials. 
+6. (OPTIONAL) Get an account on an iMac (just 1) you wish to work on in one of the two offices.  Please contact Zander to get this setup.  iMac accounts will have to get setup in person. Note, for the Windows machines you do not need a different account, you can just log on with your UF Gatorlink credentials. 
 
 7. Get access to the group's 'Sharepoint'. This has a lot of articles and related documentation that may be more sensitive and therefore cannot be on this wiki. To access the Sharepoint go to this link [this link](https://uflorida.sharepoint.com/sites/eng/mse/goluoglu/).  If you cannot get access to this page please email
  support@mse.ufl.edu and ask for permission access Dr. Goluoglu's sharepoint account, cc goluoglu@mse.ufl.edu to expedite this process.
@@ -38,37 +38,38 @@ These are in order of priority.
 ## Background tools and material
 Just like in an experimental laboratory, to be a successful member of the group you must be able to use the tools available in our computational environment. Namely, being able to interact with Linux, having some comfort using the command line, programming at some level, and performing data analysis.
 
-Learning how to use the command line and related computational tools requires practice and perseverance. Additionally, understanding some of the theoretical constructs behind what various codes are doing is imperative if you are to interpret the data produced by simulation.  
+Learning how to use the command line and related computational tools requires practice and perseverance. Additionally, understanding some of the theoretical constructs behind what various codes are doing is imperative if you are to interpret the data produced via simulation.  
 
-The next listed items should be completed if you are unfamiliar with the topic list.  A good rule of thumb, if you do not understand the title of these tasks you should complete it.  The expected knowledge obtained through these exercises are listed in bullet points after each numbered task.  You do not need to be a complete expert but at least have the ability to know where to find answers when you are stuck.  Additionally, there are various training classes offered in person on campus by people at the HiperGator, a schedule of which can be found here [here](https://help.rc.ufl.edu/doc/Training).
+The listed items should be investigated if you are unfamiliar with a topic. The expected knowledge obtained through these exercises are listed in bullet points after each numbered task.  You do not need to be a complete expert but at least have the ability to know where to find answers when you are stuck.  Additionally, there are various training classes offered in person on campus by people at the HiperGator, a schedule of which can be found here [here](https://help.rc.ufl.edu/doc/Training).
 
-1. Linux Command Line Basics. If you are unfamiliar with Linux and the command line please go through the following Udacity course to your satisfaction [Linux Course](https://www.udacity.com/course/linux-command-line-basics--ud595).  For an alternative, there is a training presented by some of the people at the HPG [UF Linux Training](https://training.it.ufl.edu/training/items/intro-to-linux-command-line.html). Expectation after completing the course:
+Note, completing the classes in the links below is optional, they are there for reference and to build your own knowledge.
+
+1. Linux Command Line Basics. If you are unfamiliar with Linux and the command line please consider going through the Udacity course to your satisfaction [Linux Course](https://www.udacity.com/course/linux-command-line-basics--ud595).  For an alternative, there is a training presented by some of the people at the HPG [UF Linux Training](https://training.it.ufl.edu/training/items/intro-to-linux-command-line.html). There is a ton of information out there on Linux, most of which can be found with a google search.  Expected knowledge:
     - You should be able to navigate through a file system using the command line interface.
     - Know how to copy files from a local computer to a remote one. E.g. from a computer in the office to skynet.
     - Perform basic edits of a text file with a command line editor.  Possible editors are VIM, emacs, nano.  
     - Remotely log into a cluster using ssh.  
 
-2. Introduction to the HiperGator (required). Please complete the following training to become acquainted with the HiperGator [Intro to HiperGator](https://training.it.ufl.edu/training/items/introduction-to-research-computing-and-hipergator.html).
+2. Introduction to the HiperGator. Please complete the following training to become acquainted with the HiperGator [Intro to HiperGator](https://training.it.ufl.edu/training/items/introduction-to-research-computing-and-hipergator.html).
     - Know how to transfer files to the HiperGator
     - Have a basic understanding of how to submit a job with a SLURM script.
     - Know how to load compilers with the module system.
     - Know how to setup a development session.
     - Know where the [HiperGator wiki](https://help.rc.ufl.edu/doc/Getting_Started) page is in case you forget things, 
 
-
-3. Understanding Version Control with Git. [Git Course](https://www.udacity.com/course/version-control-with-git--ud123).  A good cheat sheet is available [here](http://git.huit.harvard.edu/guide/)
+3. Understanding Version Control with Git. Git is most useful for those using T-ReX or developing T-ReX. This class is optional but the first part of it might be worthwhile [Git Course](https://www.udacity.com/course/version-control-with-git--ud123).  A good cheat sheet is available [here](http://git.huit.harvard.edu/guide/)
     - Make sure git is installed on the computer you plan on working on.
     - Know how to 'clone' a repository. 
     - Know how to add, commit, and push to a git repository. 
 
-4. If you have no programming experience, check out this Introduction to Python class. It is a reasonable way to get your hands dirty with minimal effort [Python Class](https://www.coursera.org/learn/python).
+4. (OPTIONAL) If you have no programming experience, check out this Introduction to Python class. It is a reasonable way to get your hands dirty with minimal effort [Python Class](https://www.coursera.org/learn/python).
     - Know how to print things to a screen and declare variables.
     - Understand the tab requirements for Python
     - Know what conditional statements are, e.g. 'if' 'else' and how to use them on a basic level.
     - Know what a 'for' and 'while' loop are
     - Understand the difference in data types, e.g. integer, float, array, string
 
-5. Fortran 90. [Quick Fortran 90 Intro](http://www.chem.ucl.ac.uk/resources/history/people/vanmourik/images/Fortran%2095-manual.pdf) This one is semi-optional but is necessary if you plan on editing any T-ReX source code.
+5. (OPTIONAL)  Fortran 90. [Quick Fortran 90 Intro](http://www.chem.ucl.ac.uk/resources/history/people/vanmourik/images/Fortran%2095-manual.pdf) Most necessary if you plan on editing any T-ReX source code.
     - Know how to declare variables.
     - Understand the difference in variable types, e.g. integer, float, array(multidimensional), character
     - Know how to compile a program.

@@ -30,7 +30,7 @@ You’re looking for a pair of files named something like id_rsa and a matching 
 
 First it confirms where you want to save the key (.ssh/id_rsa), and then it asks twice for a passphrase, which you can leave empty if you don’t want to type a password when you use the key.
 
-Now, each user that does this has to send their public key to you or whoever is administrating the Git server (assuming you’re using an SSH server setup that requires public keys). All they have to do is copy the contents of the .pub file and email it. The public keys look something like this:
+Now each user that does this has to send their public key to you or whoever is administrating the Git server (assuming you’re using an SSH server setup that requires public keys). All they have to do is copy the contents of the .pub file and email it. The public keys look something like this:
 
     $ cat ~/.ssh/id_rsa.pub
     ssh-rsa AAAAB3NzaC1yc2EAAAABIwAAAQEAklOUpkDHrfHY17SbrmTIpNLTGK9Tjom/BWDSU
@@ -41,3 +41,5 @@ Now, each user that does this has to send their public key to you or whoever is 
     NrRFi9wrf+M7Q== schacon@mylaptop.local
 
 Note, for EVERY computer you want to use to clone T-ReX you need to have a unique id\_rsa.pub key.  This includes your account on the HiperGator.
+
+Please save the ssh ket as a text file. 
